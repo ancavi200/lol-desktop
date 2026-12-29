@@ -1,0 +1,6 @@
+/target
+.env
+*.db
+mcp_lol_tools.json
+mcp_muestras.json
+ficha_completa.txt
